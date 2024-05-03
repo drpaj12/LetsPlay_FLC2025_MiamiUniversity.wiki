@@ -1,6 +1,6 @@
 # Peter Jamieson
 
-![Me Aged with AI](/INDIVIDUAL_FOLDERS/jamie/MEDIA/peter_aged_2023.jpg)
+![Me Aged with AI](../INDIVIDUAL_FOLDERS/jamie/MEDIA/peter_aged_2023.jpg)
 
 For my project in this FLC, the research question that guides me is:
 

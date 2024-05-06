@@ -8,3 +8,7 @@
 For my project in this FLC, the research question that guides me is:
 
 **Can an AI chatbot be used as a human-in-the-loop strategy helper in an auction-style game?**
+
+## Reading List
+
+My current research into the space includes several documents (with bibtex citation formats).  This space will grow too quickly for me to track everything, but there are some good resources [here](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/blob/main/INDIVIDUAL_FOLDERS/jamie/PAPERS_LEARNING/Reading_List_and_Papers.txt)

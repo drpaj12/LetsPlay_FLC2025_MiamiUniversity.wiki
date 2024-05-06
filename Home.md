@@ -1,1 +1,1 @@
-Welcome to the LetsPlay_FLC2025_MiamiUniversity wiki!
+Welcome to the LetsPlay_FLC2025_MiamiUniversity.  This is our online presentation of AI and Games in the (Let's Play)[http://www.drpeterjamieson.com/LETS_PLAY/] medium.  The wiki hosts our projects and ideas for the others.

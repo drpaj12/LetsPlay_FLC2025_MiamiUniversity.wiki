@@ -7,4 +7,5 @@
 
 ## Participants
 
-* Richard Moore
+* [Richard Moore](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore)
+* [Michael Bomholt]((https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)

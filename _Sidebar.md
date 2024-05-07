@@ -3,3 +3,5 @@
 * [Participants and their Projects](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Participants-and-their-Projects)
     * [Research Questions?](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Research-Questions)
     * [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
+    * [Richard Moore](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore)
+    * [Michael Bomholt](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)

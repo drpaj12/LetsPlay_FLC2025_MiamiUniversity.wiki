@@ -2,11 +2,16 @@
 
 ## Facilitators
 
-* [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
 * Karen Davis
+* [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
 
 ## Participants
 
 * [Michael Bomholt](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)
 * Michele Dickey
+* Dilge Dilsiz
+* [Greg Fisher](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Greg-Fisher)
+* [Roger Justus](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus)
+* [Garrison LeMasters](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Garrison-LeMasters)
 * [Richard Moore](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore)
+* [John Williams](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/John-Williams)

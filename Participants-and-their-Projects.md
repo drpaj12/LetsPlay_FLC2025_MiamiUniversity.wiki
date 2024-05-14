@@ -8,6 +8,7 @@
 ## Participants
 
 * [Michael Bomholt](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)
+* [Dennis Cheatham](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham)
 * Michele Dickey
 * Dilge Dilsiz
 * [Greg Fisher](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Greg-Fisher)

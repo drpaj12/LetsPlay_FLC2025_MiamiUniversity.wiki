@@ -11,6 +11,7 @@
 * [Dennis Cheatham](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham)
 * Michele Dickey
 * Dilge Dilsiz
+* [Joshua Godar](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Joshua-Godar)
 * [Greg Fisher](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Greg-Fisher)
 * [Roger Justus](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus)
 * [Garrison LeMasters](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Garrison-LeMasters)

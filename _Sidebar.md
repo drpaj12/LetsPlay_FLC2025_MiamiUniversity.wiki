@@ -8,4 +8,5 @@
     * [Roger Justus](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus)
     * [Garrison LeMasters](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Garrison-LeMasters)
     * [Richard Moore](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore)
+    * [Mark Peterson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Mark-Peterson)
     * [John Williams](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/John-Williams)

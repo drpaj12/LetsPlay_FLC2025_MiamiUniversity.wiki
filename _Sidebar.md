@@ -2,11 +2,15 @@
     * [Support](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Let's-Play-FLC2024-25-at-Miami-University#support)
 * [Participants and their Projects](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Participants-and-their-Projects)
     * [Research Questions?](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Research-Questions)
+    * Karen Davis
     * [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
     * [Michael Bomholt](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)
+    * [Dennis Cheatham](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham)
+    * Michele Dickey
+    * [Joshua Godar](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Joshua-Godar)
     * [Greg Fisher](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Greg-Fisher)
     * [Roger Justus](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus)
     * [Garrison LeMasters](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Garrison-LeMasters)
     * [Richard Moore](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore)
-    * [Mark Peterson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Mark-Peterson)
+    * [Andrew Revelle](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Andrew-Revelle)
     * [John Williams](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/John-Williams)

@@ -13,7 +13,7 @@ Follow these steps:
 7. Load the first prompt into the chatbot and play the game.  Note: Avoid paying too much attention to the AI's hand. Typically, this information would not be available to you, so you can enter it so the machine can play.
 8. Complete the game with the chatbot.
 
-9. - ** Reflect:** How was the game, and how did the chatbot strategically work?
+9. Now ** Reflect:** How was the game, and how did the chatbot strategically work?
 In my first game with Claude, the bot tossed a diamond card (which, by chance, was our only diamond), and we lost because we couldn't draw.
 
 10. Can you prompt the chatbot to play better strategically?  [Here](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/blob/main/INDIVIDUAL_FOLDERS/jamie/REGICIDE_with_CHATBOTS/Strategy.pdf) are some strategic ideas that people have come up with.  How might you write some of these ideas as a prompt?

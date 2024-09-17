@@ -11,6 +11,8 @@ For my project in this FLC, the research question that guides me is:
 
 ## Regicide Activity
 
+This activity gives a perspective of how can a chatbot understand and strategize for a board game:
+
 [Regicide with a chatbot](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Regicide-with-Chatbots) 
 
 ## Reading List

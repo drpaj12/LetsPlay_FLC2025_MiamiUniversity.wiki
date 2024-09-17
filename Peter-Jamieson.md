@@ -11,7 +11,7 @@ For my project in this FLC, the research question that guides me is:
 
 ## Regicide Activity
 
-[Regicide with a chatbot](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson/Regicide) 
+[Regicide with a chatbot](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Regicide-with-Chatbots) 
 
 ## Reading List
 

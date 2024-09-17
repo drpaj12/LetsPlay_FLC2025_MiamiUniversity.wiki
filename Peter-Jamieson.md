@@ -8,10 +8,11 @@
 For my project in this FLC, the research question that guides me is:
 
 **Can an AI chatbot be used as a human-in-the-loop strategy helper in an auction-style game?**
+**Can an AI chatbot be used as a human-in-the-loop to help me make a board game quickly?**
 
 ## Regicide Activity
 
-This activity gives a perspective of how can a chatbot understand and strategize for a board game:
+This activity gives a perspective of how a chatbot can understand and strategize for a board game:
 
 [Regicide with a chatbot](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Regicide-with-Chatbots) 
 

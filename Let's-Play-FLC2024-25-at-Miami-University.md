@@ -4,7 +4,7 @@ This is [our](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/P
 
 ## Links to help higher education instructors
 
-With a focus on helping Miami Faculty that might be interested in directions to take with respect to AI and their classrooms, here is a guide to our projects:
+With a focus on helping Miami Faculty who might be interested in directions to take for AI and their classrooms, here is a guide to our projects:
 
 
 ## Support

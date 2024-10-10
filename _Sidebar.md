@@ -1,4 +1,4 @@
-* [Let's Play Projects](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Let's-Play-FLC2024-25-at-Miami-University)
+* [Let's Play AI Projects](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Let's-Play-FLC2024-25-at-Miami-University)
     * [For Miami Faculty](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Let's-Play-FLC2024-25-at-Miami-University#links-to-help-higher-education-instructors)
     * [Support](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Let's-Play-FLC2024-25-at-Miami-University#support)
 * [Participants and their Projects](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Participants-and-their-Projects)

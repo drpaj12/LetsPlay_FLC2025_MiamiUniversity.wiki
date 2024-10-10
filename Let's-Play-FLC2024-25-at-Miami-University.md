@@ -6,6 +6,9 @@ This is [our](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/P
 
 With a focus on helping Miami Faculty who might be interested in directions to take for AI and their classrooms, here is a guide to our projects:
 
+### Understanding what an LLM Chatbot can do, how to improve your prompts, and the link between games, AI, and teaching from a chatbot-as-learner perspective
+
+* This activity allows a teacher to play with a chatbot and learn about what it can do - [Regicide Activity](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Regicide-with-Chatbots)
 
 ## Support
 

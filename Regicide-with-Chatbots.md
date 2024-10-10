@@ -1,6 +1,6 @@
-You need a deck of cards (52 cards with Jokers) to play regicide for this activity.
+You need a deck of cards (52 cards with Jokers) to play regicide for this activity.  The goal of this is to better understand what an AI chatbot can accomplish in playing a game.  One of the key insights is that the chatbot needs to be prompted (improving the prompts) such that it can play.  Consider the same when you are teaching a student to do something.  The process of interaction gives you insights into the skill and how better or worse instructions can lead to different results.   
 
-Follow these steps:
+### Follow these steps:
 1. Here are the rules to regicide as a txt file: [here](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/blob/main/INDIVIDUAL_FOLDERS/jamie/REGICIDE_with_CHATBOTS/rules_in_text.txt)
 2. Learn to play the game—start solo, but assume you will play with two players (you and the chatbot).
 3. Play the game solo
@@ -20,5 +20,9 @@ In my first game with Claude, the bot tossed a diamond card (which, by chance, w
 10. Can you prompt the chatbot to play better strategically?  [Here](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/blob/main/INDIVIDUAL_FOLDERS/jamie/REGICIDE_with_CHATBOTS/Strategy.pdf) are some strategic ideas that people have come up with.  How might you write some of these ideas as a prompt?
 11. Play again with your strategizing Regicide bot.
 
-Finally **Reflect - Is it better?**
+Finally, let's **Reflect - Is it better?**
+
+### Key insights and ideas going forward in this process are:
+* How do I improve the prompt for the chatbot?  Here is KUs CTE providing some basic [ideas](https://cte.ku.edu/prompting-ai-chatbots) to improve your prompts.  Chain-of-thought [more details](https://www.datacamp.com/tutorial/chain-of-thought-prompting) is a method to improve the chatbot's response.  Also, keep in mind that each chatbot has a token limit.  For example, some of the pro versions of chatbots have larger token limits [what's a token and what's a limit](https://www.supernormal.com/blog/gpt-token-limits), which you can think of in some way as the memory of the chatbot.  This is important when you expect a learner to remember something from the past portion of your discussion.
+* What did you notice about your prompts and the chatbot's behavior if you tried different chatbots?  Note that we've been using zero-shot prompts.  Zero-shot is a one-off attempt by an AI agent (it doesn't have to be a chatbot) to solve a problem based on its training.  Another technique to improve your prompts is [multi-shot prompts](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/multishot-prompting) where in our case, providing example moves that could be made with some reasoning of why might improve the strategy/performance of the chatbot.  Note, we can think of multi-shot as examples we provide to the students to help them grasp a skill or idea.
 

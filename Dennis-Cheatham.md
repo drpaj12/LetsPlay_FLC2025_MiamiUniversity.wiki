@@ -26,6 +26,12 @@ _Research Through Design and Research Into Design_
 I will design a classroom activity using tabletop game mechanics for CCA190: Creating With Generative AI, Shaping The Future. The activity will integrate parameters such as turn-based play, an end condition, and emphasis on shared, emotional experiences the activity facilitates. Groups of students will be allowed to complete the activity immediately using generative AI or by participating in the Learning Journey option. Generative AI can complete an activity quickly. I want to know if learners will be more likely to select it by designing an activity that emphasizes experience that produces deeper learning. Students will be given the option to leave class whenever they complete the activity without penalty or judgment.
 ## References
 Bowen, J. A. (2021). _Teaching change_. Johns Hopkins University Press.
+
 Frayling, C. (1993). Research in art and design. _Royal College of Art Research Papers_, 1, 1–5. https://ci.nii.ac.jp/naid/10021385850/
+
 Kahneman, D. (2012). _Thinking, Fast and Slow_. Penguin Books.
 
+## Process
+I am developing this work alongside other work on teaching and learning design as the use of Generative AI is becoming more widespread. Here's my whiteboard process.
+
+![a whiteboard in an office with writing on it that maps out thinking about a paper](https://dennischeatham.com/wp-content/uploads/2025/01/ai_projects_whiteboard.webp)

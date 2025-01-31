@@ -18,9 +18,11 @@ I will indicate which kinds of research each project activates below.
 I will operate these projects.
 ### What results when Claude AI Assistant is a teaching partner when developing a classroom activity incorporating game mechanics to facilitate a journey-like learning experience?
 _Research Into Design_
+
 I will use Claude AI Assistant as a teaching partner to help design an activity that facilitates a Learning Journey. I wish to learn how Claude AI Assistant can be useful as a learning experience designer who uses game mechanics to facilitate rich learning experiences. The activity produced will be tested with other LetsPlay Faculty Learning Community members. I may test this activity in one of my classes.
 ### Which tabletop game mechanics techniques are most likely to create a classroom activity where learners choose the Learning Journey instead of "checking off" the assignment using Generative AI?
 _Research Through Design and Research Into Design_
+
 I will design a classroom activity using tabletop game mechanics for CCA190: Creating With Generative AI, Shaping The Future. The activity will integrate parameters such as turn-based play, an end condition, and emphasis on shared, emotional experiences the activity facilitates. Groups of students will be allowed to complete the activity immediately using generative AI or by participating in the Learning Journey option. Generative AI can complete an activity quickly. I want to know if learners will be more likely to select it by designing an activity that emphasizes experience that produces deeper learning. Students will be given the option to leave class whenever they complete the activity without penalty or judgment.
 ## References
 Bowen, J. A. (2021). _Teaching change_. Johns Hopkins University Press.

@@ -32,6 +32,6 @@ Frayling, C. (1993). Research in art and design. _Royal College of Art Research 
 Kahneman, D. (2012). _Thinking, Fast and Slow_. Penguin Books.
 
 ## Process
-I am developing this work alongside other work on teaching and learning design as the use of Generative AI is becoming more widespread. Here's my whiteboard process.
+I am developing this work alongside other work on teaching and learning design as Generative AI is becoming more widespread. Here's my whiteboard process.
 
-![a whiteboard in an office with writing on it that maps out thinking about a paper](https://dennischeatham.com/wp-content/uploads/2025/01/ai_projects_whiteboard.webp)
+![a whiteboard in an office with writing on it that maps out thinking about a paper](https://github.com/user-attachments/assets/87826b07-97d4-4cca-97fd-604ee38fbe9c)

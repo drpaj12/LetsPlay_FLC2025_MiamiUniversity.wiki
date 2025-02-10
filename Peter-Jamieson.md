@@ -9,7 +9,7 @@ For my project in this FLC, the research question that guides me is:
 
 **Can an AI chatbot be used to give me feedback on my teaching of a complex game?**
 
-[AI auto feedback on teaching](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Far-a-way) 
+[Far‐a‐way:-A-game-to-test-AI-to-provide-Feedback-to-improve-a-Teach]
 
 **Can an AI chatbot be used as a human-in-the-loop strategy helper in an auction-style game?**
 **Can an AI chatbot be used as a human-in-the-loop to help me make a board game quickly?**

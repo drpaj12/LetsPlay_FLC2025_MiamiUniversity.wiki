@@ -154,7 +154,7 @@ For Claude Project with Rules, Transcript of everything and Just Teach
 
 ```
 
-# Analysis
+# Analysis and Reflection
 
 I found the feedback from the session very interesting.  In particular, I like the example that Claude suggested, and I will try this entire process again with a different group to see if it works.
 

@@ -153,3 +153,9 @@ For Claude Project with Rules, Transcript of everything and Just Teach
 - Players eventually understood, but earlier comprehension would have led to more strategic play throughout.
 
 ```
+
+# Analysis
+
+I found the feedback from the session very interesting.  In particular, I like the example that Claude suggested, and I will try this entire process again with a different group to see if it works.
+
+Overall, the feedback provided by the exercise is very interesting, and the process seems very useful as an approach to improve my teaching.  I'm disappointed with my 6/10 evaluation, but I think the evaluation is fair in retrospect.

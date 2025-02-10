@@ -9,6 +9,7 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 ### Understanding what an LLM Chatbot can do, how to improve your prompts, and the link between games, AI, and teaching from a chatbot-as-learner perspective
 
 * This activity allows a teacher to play with a chatbot and learn about what it can do - [Regicide Activity](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Regicide-with-Chatbots)
+* [AI for getting Feedback on your teach - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Far%E2%80%90a%E2%80%90way:-A-game-to-test-AI-to-provide-Feedback-to-improve-a-Teach)
 
 ## Support
 

@@ -22,22 +22,30 @@ Strengths of Your Explanation:
 
 Areas for Improvement:
 1. Clarify the Game Objective Earlier
+
      o You start by saying, "I'm not going to tell you how to win, but how to lose," which is a fun approach but may confuse new players.
+
      o Instead, briefly explain how a player loses and reinforce that all others share the win.
 
 2. Be More Precise About Passing
+
      o The official rules state that players can only pass the card to someone who hasn’t seen it yet and must either confirm or change the 
        claim.
+
      o Your explanation suggests passing is more open-ended. Emphasize that the last person must decide true/false and take the card.
 
 3. Use a Clearer Step-by-Step Example
+
      o The official rules use a simple example with Marc and Anna to explain how accepting and passing work.
+
      o You could do the same by narrating a sample round, e.g.,
        "I slide a card to you and say, ‘This is a cockroach.’ Now you have two choices: accept and guess true/false, or peek and pass it to 
         someone else."
 
 4. Emphasize the End Conditions More Clearly
+
      o You mention losing if you get four of a kind or run out of cards, but it could be clearer.
+
      o The official rules emphasize that all others win together, which helps reinforce the social dynamic.
 
 Suggested Improvements in Your Teaching Style:

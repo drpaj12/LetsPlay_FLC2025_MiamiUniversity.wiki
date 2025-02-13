@@ -1,0 +1,1 @@
+I'd like to try using AI to produce FAQs.  These FAQs would then be used to update the next version of a rulebook.  Could we use the AI to iterate on a rulebook so that we can eliminate or mitigate the FAQs?

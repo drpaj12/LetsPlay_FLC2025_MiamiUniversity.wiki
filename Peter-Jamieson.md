@@ -13,6 +13,8 @@ _**_Experiment 1:_**_ [Far‐a‐way:A game to test AI to provide Feedback to im
 
 _**_Experiment 2:_**_ [Cafe Baras: Teach prepared by reading rules and using Notebook LM as only aids](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Cafe-Baras)
 
+_**_Experiment 3:_**_ [Jekyll & Hyde vs Scotland Yard: Teach prepared by reading rules and using Notebook LM as only aids](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Jekyll-&-Hyde-vs--Scotland-Yard)
+
 **Can an AI chatbot be used as a human-in-the-loop strategy helper in an auction-style game?**
 **Can an AI chatbot be used as a human-in-the-loop to help me make a board game quickly?**
 

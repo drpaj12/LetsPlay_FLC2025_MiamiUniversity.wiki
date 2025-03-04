@@ -5,7 +5,7 @@
     * [Research Questions?](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Research-Questions)
     * [Michael Bomholt](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Michael-Bomholt)
     * [Dennis Cheatham](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham)
-    * Karen Davis
+    * [Karen Davis](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Karen-Davis)
     * Michele Dickey
     * [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
     * [Roger Justus](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus)

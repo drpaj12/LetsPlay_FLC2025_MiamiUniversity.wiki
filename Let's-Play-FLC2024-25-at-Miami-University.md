@@ -13,7 +13,13 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 ### Using LLMs to give you feedback about your teaching
 
 * This activity shows how a teacher used AI to get feedback on teaching a game - [AI for getting Feedback on your teach of Cockroach Poker - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore) 
-* This activity shows how a teacher used AI to get feedback on teaching a game - [AI for getting Feedback on your teach of Faraway - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Far%E2%80%90a%E2%80%90way:-A-game-to-test-AI-to-provide-Feedback-to-improve-a-Teach)
+* This activity shows how a teacher used AI to get feedback on teaching a game - Game has a Threshold Concept - [AI for getting Feedback on your teach of Faraway - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Far%E2%80%90a%E2%80%90way:-A-game-to-test-AI-to-provide-Feedback-to-improve-a-Teach)
+
+### Using LLMs to help you prepare and then give feedback of your teaching
+
+* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teach of Cafe Baras - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Cafe-Baras)
+* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teach of Jekyll&Hyde - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Jekyll-&-Hyde-vs--Scotland-Yard)
+
 
 ## Support
 

@@ -2,7 +2,7 @@
 
 ## Facilitators
 
-* Karen Davis
+* [Karen Davis](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Karen-Davis)
 * [Peter Jamieson](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Peter-Jamieson)
 
 ## Participants

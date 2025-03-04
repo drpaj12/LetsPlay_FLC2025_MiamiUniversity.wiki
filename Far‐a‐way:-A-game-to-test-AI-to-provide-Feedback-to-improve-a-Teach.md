@@ -1,6 +1,6 @@
 # Question
 
-The goal of this activity is to test how useful ChatBot LLMs are at providing feedback to our teaching.  
+The goal of this activity is to test how useful ChatBot LLMs are at providing feedback to our teaching.  The game chosen is notable in that there is a threshold concept on how the scoring works.
 
 # Method
 1. Choose a game - Faraway (https://boardgamegeek.com/boardgame/385761/faraway) - includes pdf of ruleset [Rules](https://boardgamegeek.com/file/download_redirect/f78672f6215dc701798c7cd980b9ec93a49370fa029b2ead/Faraway-rules-EN.pdf)

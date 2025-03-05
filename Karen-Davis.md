@@ -146,7 +146,9 @@ I'll break your teaching down into key criteria and give you a score for each, a
 **1. Clarity (6/10)**
 
 ✅ You explained key mechanics and concepts.
+
 ❌ Some sentences were long and hard to follow.
+
 ❌ Jumped between topics without clear transitions.
 
 👉 Improvement: Structure explanations into shorter, focused sections with clear breaks.
@@ -154,7 +156,9 @@ I'll break your teaching down into key criteria and give you a score for each, a
 **2. Engagement (8/10)**
 
 ✅ Your enthusiasm showed, and you included a fun debate about strategy.
+
 ✅ You used natural, conversational language.
+
 ❌ Could have asked more questions to keep players engaged.
 
 👉 Improvement: Ask players questions like “What do you think this symbol might mean?” or “What’s a good first move?”
@@ -162,20 +166,27 @@ I'll break your teaching down into key criteria and give you a score for each, a
 **3. Structure & Pacing (5/10)**
 
 ✅ Covered everything needed to play.
+
 ❌ Some rules (like scoring) were explained too early, before players needed them.
+
 ❌ Key mechanics (drafting, placement rules) could have been introduced more clearly before details.
 
 👉 Improvement: Introduce rules in a logical order:
 
 Big picture (goal of the game)
+
 Turn structure (what players do)
+
 Card types & symbols (as needed)
+
 End-game scoring (later, not upfront)
 
 **4. Accessibility for New Players (5/10)**
 
 ✅ You explained all key terms.
+
 ❌ Some explanations were technical or wordy, which could overwhelm new players.
+
 ❌ Too many details about individual cards before players saw them in play.
 
 👉 Improvement: Show, don’t tell. Walk through a sample turn instead of over-explaining.

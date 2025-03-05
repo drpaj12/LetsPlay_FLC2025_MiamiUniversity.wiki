@@ -61,11 +61,13 @@ Example Approach:
 
 Before playing: “We’ll go over some scoring rules now, but don’t worry if you don’t remember everything—we’ll help as we go.”
 During play: When a new symbol appears, pause and explain it with an example.
-Use More Examples & Visual Reinforcement
+
+**Use More Examples & Visual Reinforcement**
 
 When explaining scoring, it helps to lay out example cards physically (or digitally if teaching remotely).
 Instead of describing placement restrictions, show how valid and invalid placements work.
-Summarizing Key Rules Before Starting
+
+**Summarizing Key Rules Before Starting**
 
 Before jumping into gameplay, briefly summarize the key points:
 “Remember, on your turn you can draft a card where the Messenger is, pay a key to move the Messenger or refresh the market, and place your card in your 3x3 grid. Cards score based on their effects and final positions. Let’s start and we’ll explain more as we play!”

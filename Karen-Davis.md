@@ -103,12 +103,12 @@ End-Game Scoring (Bottom Scroll) – This tells you how the card earns points at
 "For example, a card might give points for every gold shield in its column. Another might give bonus points if placed in the bottom row. We’ll go over specific symbols as they appear."
 
 4. Special Rules (Keys, Flipping Cards, & Coins at Game End)
-Keys (★ multi-use resource)
 
-Pay 1 key to move the Messenger up or down.
-Pay 1 key to refresh the marketplace (if you don’t like the cards available).
-Each unused key = 1 point at the end of the game.
-Coins at Game End
+* Keys (★ multi-use resource)
+* Pay 1 key to move the Messenger up or down.
+* Pay 1 key to refresh the marketplace (if you don’t like the cards available).
+* Each unused key = 1 point at the end of the game.
+* Coins at Game End
 
 Coins are not worth points unless stored in a purse (special cards let you bank coins for points).
 Running Out of Coins?
@@ -173,13 +173,10 @@ I'll break your teaching down into key criteria and give you a score for each, a
 
 👉 Improvement: Introduce rules in a logical order:
 
-Big picture (goal of the game)
-
-Turn structure (what players do)
-
-Card types & symbols (as needed)
-
-End-game scoring (later, not upfront)
+* Big picture (goal of the game)
+* Turn structure (what players do)
+* Card types & symbols (as needed)
+* End-game scoring (later, not upfront)
 
 **4. Accessibility for New Players (5/10)**
 

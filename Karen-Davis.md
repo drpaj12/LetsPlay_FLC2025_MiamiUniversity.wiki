@@ -19,7 +19,8 @@ You acknowledge that certain mechanics may be confusing and invite discussion as
 
 You preemptively explain potential questions about shield interactions, key usage, and scoring conditions.
 You offer examples to illustrate concepts, like placing shields in columns and using purses for extra points.
-Encouraging Players to Learn as They Go
+
+**Encouraging Players to Learn as They Go**
 
 You reassure players that they can read and discuss symbols as they appear, rather than frontloading too much information.
 You mention that you keep score as you go, which helps reinforce learning through play.

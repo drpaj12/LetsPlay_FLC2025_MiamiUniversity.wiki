@@ -1,1 +1,3 @@
+![Castle Combo](https://drive.google.com/file/d/1IIeUOa7JxCnT8UuuJ8njzUrhpFT9teq4/view?usp=sharing)
+
 I taught _[Castle Combo](https://boardgamegeek.com/boardgame/416851/castle-combo)_ and recorded myself talking. I uploaded the unedited transcript to ChatGPT and asked it to critique my teaching. It offered to give me an improved version of my teaching script, and it also offered tweaks based on my personal teaching style. I asked it for an actual grade on my teaching, followed by an evaluation (strengths and weaknesses) of my teaching compared to the published rules. [You can see all of the interaction here.](https://chatgpt.com/share/67c60ddd-aa0c-8007-974b-311711ab7265)

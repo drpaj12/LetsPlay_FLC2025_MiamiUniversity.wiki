@@ -158,7 +158,7 @@ _Holds up one finger_
 
 _Holds up two fingers_
 
-## STEP 2: USE SPECIALISTS** - These character cards let you take special actions. For example, I'll play this Beebeard specialist, which allows me to peek at the top three cards of the deck.
+**STEP 2: USE SPECIALISTS** - These character cards let you take special actions. For example, I'll play this Beebeard specialist, which allows me to peek at the top three cards of the deck.
 
 _Holds up three fingers_
 

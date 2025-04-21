@@ -15,7 +15,11 @@ _**_Experiment 2:_**_ [Cafe Baras: Teach prepared by reading rules and using Not
 
 _**_Experiment 3:_**_ [Jekyll & Hyde vs Scotland Yard: Teach prepared by reading rules and using Notebook LM as only aids](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Jekyll-&-Hyde-vs--Scotland-Yard)
 
-**Can an AI chatbot be used as a human-in-the-loop strategy helper in an auction-style game?**
+**Can an AI chatbot be used as a human-in-the-loop strategy helper in an a negotiation game?**
+
+_**_Experiment 1:_**_ [Zoo Vadis: A game to test AI to provide strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game)
+
+
 **Can an AI chatbot be used as a human-in-the-loop to help me make a board game quickly?**
 
 ## Regicide Activity

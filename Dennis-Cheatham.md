@@ -162,7 +162,7 @@ _Holds up two fingers_
 
 _Holds up three fingers_
 
-## STEP 3: HARVEST FOR VICTORY** - This is where things get interesting! I could harvest plants from my garden to claim Victory Cards, which are worth a whopping 8 points each and grant special abilities.
+**STEP 3: HARVEST FOR VICTORY** - This is where things get interesting! I could harvest plants from my garden to claim Victory Cards, which are worth a whopping 8 points each and grant special abilities.
 
 ### The "Aha!" Moment
 

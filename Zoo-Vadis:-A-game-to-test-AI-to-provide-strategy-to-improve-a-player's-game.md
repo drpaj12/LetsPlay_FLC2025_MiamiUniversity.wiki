@@ -26,7 +26,7 @@ For Claude (or an LLM of your choice) with Rules, and as
 + 5) Provide me with some wild swing-like moves I might need to do if I'm having problems.
 + 6) Can you predict where I will finish in the game ranking?  This should be a number 1 through 7 with a confidence value.
 
-+ 0) Rules summary from Claude LLM = "
++ 0) Rules summary from Claude LLM = 
 + # ZOO VADIS - RULES SUMMARY
 
 + ## OBJECTIVE
@@ -141,10 +141,12 @@ For Claude (or an LLM of your choice) with Rules, and as
 + - Still use peacocks to tailor the board to player count
 
 + 1)
-"
+
 ```
 
+# Results from each LLM and related faction
 
+# Discussion of what happened in the game and the LLM strategy
 
 # Analysis and Reflection
 

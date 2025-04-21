@@ -156,7 +156,7 @@ Now, watch carefully as I take my first turn. Every turn in Vicious Gardens foll
 
 _Holds up one finger_
 
-##STEP 1: PLANT** - I'll place this Fuzzlesquash card in my Produce plot. Each plant in your garden is worth one point, but they serve another crucial purpose that we'll see shortly.
+**STEP 1: PLANT** - I'll place this Fuzzlesquash card in my Produce plot. Each plant in your garden is worth one point, but they serve another crucial purpose that we'll see shortly.
 
 _Holds up two fingers_
 

@@ -108,61 +108,107 @@ In this experiment, I want to learn how you would use effective teaching practic
 So, teach me the game, vicious gardens, and do it in a way that gives me the greatest chance of success of playing the game but also in a way that’s engaging and fun!
 
 _Professor walks in, carrying a colorful box with "Vicious Gardens" emblazoned across it, and sets it on the table with dramatic flair_
-#WELCOME TO GARDEN WARFARE 101!
+
+## WELCOME TO GARDEN WARFARE 101!
+
 _Writes on board: "Vicious Gardens: Where Friendly Gardening Meets Ruthless Strategy"_
+
 Good morning, everyone! I'm Professor Claude, and today we're going to explore a fascinating card game called Vicious Gardens. Now, I know what you might be thinking—"gardening" and "vicious" don't typically go together, right? That's exactly what makes this game so brilliantly subversive!
+
 _Opens box and begins arranging game components_
-##The Big Picture
+
+## The Big Picture
+
 Before we dive into mechanics, let's understand what makes this game special. Vicious Gardens brilliantly combines two contrasting themes:
+
 1. The peaceful, nurturing act of growing plants
 2. The cutthroat competition of strategic sabotage
+
 It's this tension between creation and destruction that gives the game its unique appeal. You'll be carefully cultivating your garden while simultaneously plotting how to ruin your neighbor's prized plants!
-**Core Concept Visualization
+
+## Core Concept Visualization
+
 _Draws a simple diagram showing:
 | YOUR GARDEN    | OPPONENT'S GARDEN |
 | -------- | ------- |
 | [Plant Cards] -->  | [Sabotage!]    |
 | [Growth]  |  <-- [Attack!]   |
 Think of it as managing your own small botanical ecosystem while occasionally sending pests over to your neighbor. It's competitive gardening taken to a delightfully devious extreme!
-**Learning Through Experience
+
+## Learning Through Experience
+
 Let's set up a quick demonstration round. I'll be Player 1, and I'd like you to be Player 2. Don't worry about remembering everything at once—we'll learn by doing!
+
 _Sets up two player areas with plot spaces_
+
 First, we each start with our own garden plots divided into four categories: Fruits, Flowers, Produce, and Herbs.
+
 _Places category markers_
+
 I'll deal us each a hand of plant cards. These gorgeously illustrated cards represent the various plants you can grow. Notice how each one belongs to a specific category.
-**The Three-Step Turn Structure
+
+## The Three-Step Turn Structure
+
 Now, watch carefully as I take my first turn. Every turn in Vicious Gardens follows these three simple steps:
+
 _Holds up one finger_
+
 ##STEP 1: PLANT** - I'll place this Fuzzlesquash card in my Produce plot. Each plant in your garden is worth one point, but they serve another crucial purpose that we'll see shortly.
+
 _Holds up two fingers_
-##STEP 2: USE SPECIALISTS** - These character cards let you take special actions. For example, I'll play this Beebeard specialist, which allows me to peek at the top three cards of the deck.
+
+## STEP 2: USE SPECIALISTS** - These character cards let you take special actions. For example, I'll play this Beebeard specialist, which allows me to peek at the top three cards of the deck.
+
 _Holds up three fingers_
-##STEP 3: HARVEST FOR VICTORY** - This is where things get interesting! I could harvest plants from my garden to claim Victory Cards, which are worth a whopping 8 points each and grant special abilities.
-##The "Aha!" Moment
+
+## STEP 3: HARVEST FOR VICTORY** - This is where things get interesting! I could harvest plants from my garden to claim Victory Cards, which are worth a whopping 8 points each and grant special abilities.
+
+### The "Aha!" Moment
+
 _Leans in with enthusiasm_
+
 Here's where the strategic tension comes in—plants are worth points just sitting in your garden, but you must harvest them (removing them from your garden) to get the more valuable Victory Cards! So when do you harvest? That's the crucial decision you'll face throughout the game.
+
 _Demonstrates by removing plants from garden_
-**The Delightful Sabotage
+
+## The Delightful Sabotage
+
 Now for the truly vicious part! Some specialist cards let you sabotage your opponents. Watch as I play this Curmudgeon specialist to steal a plant from your garden!
+
 _Dramatically takes a card from the demonstration opponent area_
+
 The joy of this game comes from these moments—carefully building your garden only to have your opponents mess with it, and finding clever ways to return the favor!
-##Path to Victory
+
+## Path to Victory
+
 The game ends when someone claims their third Victory Card—taking the End of Season token and triggering one final round. Then you add up your points:
+
 * 8 points for each Victory Card
 * 1 point for each plant still in your garden
+
 The gardener with the most points becomes the Official Master Gardener!
-**PRACTICAL EXERCISE
+
+## PRACTICAL EXERCISE
+
 _Distributes cards to students_
+
 Let's all team up in pairs and play through a sample round. Focus on the core loop:
+
 1. Plant a card
 2. Consider using a specialist
 3. Decide whether to harvest for a Victory Card
+
 As you play, ask yourself: "Should I keep building my garden or cash in for a Victory Card now?"
-##Why This Game Matters
+
+## Why This Game Matters
+
 What makes Vicious Gardens special is how it creates a perfect balance between building something beautiful and strategic timing. It teaches us that sometimes, to achieve greater success, we need to sacrifice what we've built. It's quick to learn but offers rich strategic depth.
+
 _Closes with enthusiasm_
+
 I hope you're as excited about Vicious Gardens as I am! For next class, I want you to come prepared to discuss your favorite strategic moment from your practice game. What surprising move did you or your opponent make? How did it change the game?
 Any questions before we break into our practice session?
+
 ***
 **March 23, 2025:** My original idea for this Faculty Learning Community is below. It's huge. It's ambitious. And it is more than I could implement with the time I had. I still want to pursue the research below, but it will have to wait.
 

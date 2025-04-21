@@ -135,6 +135,7 @@ _Draws a simple diagram showing:_
 | -------- | ------- |
 | [Plant Cards] -->  | [Sabotage!]    |
 | [Growth]  |  <-- [Attack!]   |
+
 Think of it as managing your own small botanical ecosystem while occasionally sending pests over to your neighbor. It's competitive gardening taken to a delightfully devious extreme!
 
 ## Learning Through Experience

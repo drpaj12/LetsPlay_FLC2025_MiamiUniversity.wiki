@@ -92,9 +92,12 @@ You mentioned at the end that "the best way to learn this game is to play it," b
 Your teaching shows genuine enthusiasm and a structured approach to learning. By incorporating more active engagement techniques and consistent terminology, you can further enhance your teaching effectiveness - whether for Backgammon or academic content.
 
 ***
+
+# Claude Teaches Me Vicious Gardens
+
 **April 16, 2025:** After completing the Backgammon teaching exercise, I wanted more. So, I decided to have Claude teach me how to play [Vicious Gardens](https://www.kickstarter.com/projects/rossbruggink/vicious-gardens), a board game I bought on Kickstarter that arrived on my doorstep in February. I am a sucker for beautifully designed games and this was one. I wanted to know what techniques Claude, as an educator, would use to teach me something new. Here's what happened:
 
-##Prompt
+## Prompt
 
 Let’s try an experiment. I want you to act as if you are a college professor and I am a college student. 
 

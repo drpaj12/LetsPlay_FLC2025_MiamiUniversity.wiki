@@ -128,7 +128,8 @@ It's this tension between creation and destruction that gives the game its uniqu
 
 ## Core Concept Visualization
 
-_Draws a simple diagram showing:
+_Draws a simple diagram showing:_ 
+
 | YOUR GARDEN    | OPPONENT'S GARDEN |
 | -------- | ------- |
 | [Plant Cards] -->  | [Sabotage!]    |

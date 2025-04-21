@@ -93,9 +93,17 @@ Your teaching shows genuine enthusiasm and a structured approach to learning. By
 
 ***
 **April 16, 2025:** After completing the Backgammon teaching exercise, I wanted more. So, I decided to have Claude teach me how to play [Vicious Gardens](https://www.kickstarter.com/projects/rossbruggink/vicious-gardens), a board game I bought on Kickstarter that arrived on my doorstep in February. I am a sucker for beautifully designed games and this was one. I wanted to know what techniques Claude, as an educator, would use to teach me something new. Here's what happened:
-##That’s a super helpful overview. Let’s try an experiment. I want you to act as if you are a college professor and I am a college student. The topic of your course is the game Vicious Gardens. You must act as if I have never heard of this game before and I’m unfamiliar with any of its concepts. 
+
+##Prompt
+
+Let’s try an experiment. I want you to act as if you are a college professor and I am a college student. 
+
+The topic of your course is the game Vicious Gardens. You must act as if I have never heard of this game before and I’m unfamiliar with any of its concepts. 
+
 In this experiment, I want to learn how you would use effective teaching practices to teach me in a way that gets me excited about something that I know nothing about. I want to use this experiment to help me develop my own teaching so I might become a more effective educator, especially when introducing content that’s brand new.
+
 So, teach me the game, vicious gardens, and do it in a way that gives me the greatest chance of success of playing the game but also in a way that’s engaging and fun!
+
 _Professor walks in, carrying a colorful box with "Vicious Gardens" emblazoned across it, and sets it on the table with dramatic flair_
 #WELCOME TO GARDEN WARFARE 101!
 _Writes on board: "Vicious Gardens: Where Friendly Gardening Meets Ruthless Strategy"_

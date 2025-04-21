@@ -25,6 +25,123 @@ For Claude (or an LLM of your choice) with Rules, and as
 + 4) Provide a step-by-step document explaining your reasoning for why I should play the way you are suggesting.
 + 5) Provide me with some wild swing-like moves I might need to do if I'm having problems.
 + 6) Can you predict where I will finish in the game ranking?  This should be a number 1 through 7 with a confidence value.
+
+0) Rules summary from Claude LLM = "
+# ZOO VADIS - RULES SUMMARY
+
+## OBJECTIVE
+Earn laurels as you navigate your animals into the Star Exhibit. The game ends when all spaces in the Star Exhibit are filled. The player with the most laurels wins and becomes Zoo Mascot, but your laurels are worth nothing unless at least one of your animals reaches the Star Exhibit.
+
+## SETUP
+1. Place the board in the center with the side matching your player count
+2. Place peacock figures on spaces matching your player count
+3. Place "I" laurel tokens beside the board; mix other laurels in the cloth bag
+4. Draw and place one laurel token face-up on each designated space
+5. Stack the Zoo Keeper token on the laurel below the Star Exhibit
+6. Each player selects a species and takes the screen, 2 ability tiles, and 6 animal figures
+7. Each player takes two "I" laurel tokens
+8. The player who most recently visited a zoo goes first
+
+## GAMEPLAY
+On your turn, take ONE of these actions:
+1. Add an animal to the zoo
+2. Advance one of your animals
+3. Advance a peacock
+4. Move the Zoo Keeper
+
+### ADD AN ANIMAL TO THE ZOO
+Take an animal from your supply and place it on any open space in one of the four exhibits at the bottom of the board.
+
+### ADVANCE ONE OF YOUR ANIMALS
+Move one of your animals from one exhibit up a path to the next exhibit. You can only do this if:
+- You have majority support (votes) from the exhibit you're leaving, OR
+- The Zoo Keeper is on the path you want to advance along
+
+#### Voting
+- Each animal in an exhibit gets one vote
+- You automatically get votes from your own animals
+- Other players may offer or withhold their votes
+- Peacocks can be bribed for votes with laurel tokens (minimum value "II")
+- Vote requirements: 2 votes for 3-space exhibits, 3 votes for 5-space exhibits, 4 votes for 7-space exhibits
+
+#### Collecting Laurels
+- When moving an animal along a path, collect the laurel token there
+- Replace it with a new token from the bag
+- Players who give supporting votes earn "I" laurel tokens (if available)
+
+### ADVANCE A PEACOCK
+Move a peacock from one exhibit up a path to the next exhibit.
+- Peacocks don't need votes to advance
+- You earn a "I" laurel token when you move a peacock
+- Peacocks never collect laurel tokens
+- Peacocks can enter the Star Exhibit
+
+### MOVE THE ZOO KEEPER
+Move the Zoo Keeper to any other laurel token on the board.
+- Animals can advance along a path with the Zoo Keeper without needing votes
+- The Zoo Keeper covers the laurel token (animal doesn't collect it when passing)
+
+### SPECIAL LAUREL TOKENS
+- Peacock Laurel (II): Advance a peacock as a bonus action
+- Zoo Keeper Laurel (II): Move the Zoo Keeper as a bonus action
+- Ability Laurel (II): Recover one of your used ability tiles
+
+## MAKING DEALS
+- Players can trade laurels, promises of votes, or other in-game actions
+- Promises within the same turn must be kept
+- All other promises can be broken or kept at player's discretion
+- Negotiations are allowed between any players at any time
+
+## ANIMAL ABILITIES
+Each species has two unique ability tiles:
+- You can't use your ability on yourself, only to help other players
+- After using an ability tile, remove it from your screen
+- You receive "I" laurel tokens (0-2) when your ability is used
+- Special ability laurel tokens let you recover a used ability
+
+## SPECIES OVERVIEW AND STRATEGIES
+
+### HYENA
+**Ability**: Allow an additional action to move the Zoo Keeper
+**Strategy**: Help other players by offering them flexibility with Zoo Keeper movement, potentially allowing multiple animals to advance without votes in a single turn. Use this to negotiate favorable deals.
+
+### TIGER
+**Ability**: Allow an animal moving over the Zoo Keeper to collect the laurel
+**Strategy**: Maximize the value of laurel tokens by helping players collect tokens that would otherwise be covered by the Zoo Keeper. Position yourself to negotiate when valuable laurels are covered.
+
+### MARMOSET
+**Ability**: Allow a moving animal to collect a different laurel token from the board
+**Strategy**: Help players target high-value laurels anywhere on the board. Watch the board for valuable laurels and offer your ability when they appear, demanding good compensation.
+
+### CROCODILE
+**Ability**: Allow an animal to advance again after it enters a 1-space exhibit
+**Strategy**: Help players advance quickly through the zoo by offering double movement. This powerful ability can help negotiate favorable positions and deals, especially for players looking to reach the Star Exhibit quickly.
+
+### IBIS
+**Ability**: Allow a moving animal to enter a full exhibit
+**Strategy**: Help players bypass bottlenecks by letting them enter full exhibits. This becomes increasingly valuable later in the game when exhibits fill up and movement becomes restricted.
+
+### ARMADILLO
+**Ability**: Allow an animal to advance through a tunnel without majority support
+**Strategy**: Offer players shortcuts through tunnels even when they don't have the votes. This can be particularly powerful for bypassing exhibits where gaining votes would be difficult.
+
+### RHINO
+**Ability**: Allow a moving animal to move any second animal with it
+**Strategy**: Help move two animals at once, which can be valuable for repositioning key animals. This ability can be used both to help others and to advance your own animals alongside others.
+
+## GAME END AND WINNING
+The game ends immediately when all spaces in the Star Exhibit are filled.
+- Only players with at least one animal in the Star Exhibit can win
+- The player with the most laurels wins
+- In case of a tie, the tied player who reached the Star Exhibit first wins
+
+## CLASSIC/BEGINNER VARIANT
+- Play without animal ability tiles
+- Treat ability laurel tokens as regular "II" laurel tokens
+- Still use peacocks to tailor the board to player count
+
+1)
+"
 ```
 
 

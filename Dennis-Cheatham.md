@@ -3,6 +3,7 @@
 Here in the second semester of our Learning Community, I used Generative AI to reflect on my teaching in two ways:
 1. Claude evaluated how I taught a game to someone else that they had never played before
 2. Claude simulated engaging teaching practices and taught me how to play a game I had never played
+
 These modes revealed some insights into how Claude can be helpful for teaching and learning, as well as how board games serve as useful stand-ins for various types of content we may teach as instructors. Below are a few things I discovered. Here's to the journey ahead!
 -Dennis
 # Backgammon Instruction as a Reflection on my Teaching

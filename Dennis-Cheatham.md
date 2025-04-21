@@ -1,3 +1,8 @@
+# Claude + Board Games = Teaching and Learning Discoveries
+**April 20, 2025:** I _love_ board games. I am intrigued by Generative AI. I also want to improve my teaching. In our Faculty Learning Community this semester, our facilitators challenged our cohort to combine all three. The takeaways? I learned some new games, met some new friends (who happen to be educators at Miami University), and discovered that I had some seriously flawed assumptions in my teaching. The biggest one? I tend to jump to the activity instead of setting up the main deliverables or objectives (aka, the "win condition" or "end state" of a board game that propels the action.
+Here in the second semester of our Learning Community, I used Generative AI to reflect on my teaching in two ways:
+1. Using Generative AI to evaluate how I teach a game
+2. 
 # Backgammon Instruction as a Reflection on my Teaching
 Students sometimes sign up for office hours with me to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon)--my favorite board game. I've taught many people how to play Backgammon, but that doesn't mean I do it well. In fact, because I know the game so well, I probably do a lousy job of teaching it. So, I recorded myself teaching Backgammon and asked Anthropic Claude, a Generative AI Tool, to analyze the transcript of my teaching. Here's what happened. [View the full chat with Anthropic Claude](https://claude.ai/share/11b5ce49-8343-4c56-8d03-69a88ddb5757)
 ***

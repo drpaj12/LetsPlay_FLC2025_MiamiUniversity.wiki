@@ -153,9 +153,29 @@ What we observed is that the strategy was helpful in playing out the game with s
 * 2nd Player as the Rhinos using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Armadillos)
 * 3rd Player (winner) as the Crocodiles (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Crocodiles)
 * 4th Player as the Tigers using Google Notebook (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Tigers)
-* 5th Player as the Rhinos using ChatGPT, but missing the prompt above, so the LLM was making up rules and ideas
+* 5th Player as the Armadillos using ChatGPT, but missing the prompt above, so the LLM was making up rules and ideas
+
+Game 2 (Six Player)
+* 1st Player as the Armadillo using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g2_Armadillo)
+* 2nd Player (winner) as the Marmosets using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g2_Marmosets)
+* 3rd Player as the Ibis using Google Notebook (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g2_Ibis)
+* 4th Player as the Rhinos
+* 5th Player as the Hyenas
+* 6th Players as the Crocodiles using Claude (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g2_Crocodiles)
+
+Game 3 (Five Players)
+* 1st Player as the Marmosets
+* 2nd Player as the Rhinos
+* 3rd Player as the Ibis using Claude (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g3_Ibis)
+* 4th Player as the Tiger using ChatGPH (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g3_Tiger)
+* 5th Player (winner) as the Hyenas using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/g3_Hyennas)
 
 # Discussion of what happened in the game and the LLM strategy
 
+With the idea that the game is a dynamic game that is not zero-sum, learning negotiation and success is very hard.  In all 4 cases, the advice provided is good, but sits on the somewhat generic side.  Also, the amount of text in each case makes some of the prescribed suggestions hard to follow.  However, the approach to understanding how an LLM can help with deeper skills seems to be applicable.  The conclusion is that for tasks a deeper conversation that went back and forth would provide better results, but this is not always doable in a real-time game like Zoo-vadis.
+
+Some of the ideas such as "control the narrative" or "Talk constantly: Say things like, “I can move your animal and help mine move with it.”" are fascinating in that they are suggestions of behavior, which is a further level above strategy.  Our winner in all three games was amicable in almost all negotiations, but this wasn't mentioned as a strategic approach and was just in the nature of the player.
+
 # Analysis and Reflection
 
+The reality of this experiment is it was fascinating.  This was our first attempt at not using LLMs 

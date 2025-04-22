@@ -146,6 +146,15 @@ For Claude (or an LLM of your choice) with Rules, and as
 
 # Results from each LLM and related faction
 
+We repeated this 3 times in a five-player (3 new players and two who had played), six-player (one new player), and five-player game (one new player).  We used Google Notebook, Claude, and ChatGPT depending on the player, and for each game, the faction and the first player changed. 
+
+What we observed is that the strategy was helpful in playing out the game with some obvious choices and somewhat faction-focused ideas based on player order.   Here are the responses generated for the first game:
+* 1st Player as the Marmosets using Claude (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Marmosets)
+* 2nd Player as the Armadillos using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Armadillos)
+* 3rd Player (winner) as the Crocodiles (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Crocodiles)
+* 4th Player as the Tigers using Google Notebook (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Tigers)
+* 5th Player as the Rhinos using ChatGPT, but missing the prompt above, so the LLM was making up rules and ideas
+
 # Discussion of what happened in the game and the LLM strategy
 
 # Analysis and Reflection

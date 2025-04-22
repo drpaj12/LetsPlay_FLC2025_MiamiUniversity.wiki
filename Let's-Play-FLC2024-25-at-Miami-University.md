@@ -15,12 +15,16 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 * This activity shows how a teacher used AI to get feedback on teaching a game - [AI for getting Feedback on your teach of Cockroach Poker - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Richard-Moore) 
 * This activity shows how a teacher used AI to get feedback on teaching a game - Game has a Threshold Concept - [AI for getting Feedback on your teach of Faraway - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Far%E2%80%90a%E2%80%90way:-A-game-to-test-AI-to-provide-Feedback-to-improve-a-Teach)
 * This activity shows how a teacher used AI to get feedback on teaching a game - [AI for getting feedback on a teach of Castle Combo](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Karen-Davis)
+* This activity shows how a teacher interacts with AI to get feedback on their teaching and understanding of games - [AI for getting feedback on teaching Backgammon and Understanding Vicious Gardens](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham)
 
-### Using LLMs to help you prepare and then give feedback of your teaching
+### Using LLMs to help you prepare and then give feedback on your teaching
 
-* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teach of Cafe Baras - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Cafe-Baras)
-* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teach of Jekyll&Hyde - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Jekyll-&-Hyde-vs--Scotland-Yard)
+* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teaching of Cafe Baras - Version A](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Cafe-Baras)
+* This activity shows how a teacher used AI to prepare a lesson plan to teach the game and then got feedback on teaching a game they had never played - [AI for preparing and getting Feedback on your teaching of Jekyll&Hyde - Version B](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Jekyll-&-Hyde-vs--Scotland-Yard)
 
+### Using LLMs to help tutor strategy (We argue strategy is related to more advanced level 2 skills that we teach)
+
+* This activity looks at how well LLMs are at providing tutoring in a negotiation-style game - [Zoo Vadis: A game to test AI to give strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game).  The results suggest that in this space, more thought needs to be made on how to prompt the LLMs to provide smaller steps in improving strategy as more digestible learning steps.
 
 ## Support
 

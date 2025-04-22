@@ -172,10 +172,10 @@ Game 3 (Five Players)
 
 # Discussion of what happened in the game and the LLM strategy
 
-With the idea that the game is a dynamic game that is not zero-sum, learning negotiation and success is very hard.  In all 4 cases, the advice provided is good, but sits on the somewhat generic side.  Also, the amount of text in each case makes some of the prescribed suggestions hard to follow.  However, the approach to understanding how an LLM can help with deeper skills seems to be applicable.  The conclusion is that for tasks a deeper conversation that went back and forth would provide better results, but this is not always doable in a real-time game like Zoo-vadis.
+With the idea that the game is a dynamic game that is not zero-sum, learning negotiation and success is very hard.  In all 4 cases, the advice provided is good, but sits on the somewhat generic side.  Also, the amount of text in each case makes some of the prescribed suggestions hard to follow.  However, the approach to understanding how an LLM can help with deeper skills seems to be applicable.  The conclusion is that for tasks, a deeper conversation that went back and forth would provide better results, but this is not always doable in a real-time game like Zoo-vadis.
 
 Some of the ideas such as "control the narrative" or "Talk constantly: Say things like, “I can move your animal and help mine move with it.”" are fascinating in that they are suggestions of behavior, which is a further level above strategy.  Our winner in all three games was amicable in almost all negotiations, but this wasn't mentioned as a strategic approach and was just in the nature of the player.
 
 # Analysis and Reflection
 
-The reality of this experiment is it was fascinating.  This was our first attempt at not using LLMs 
+The reality of this experiment is that it was fascinating.  This was our first attempt at not using LLMs to teach the basics of a game (the system and rules), but the strategy was to do well.  After this first attempt, we might argue that what needs to be thought out better is how to refine the information provided and create it as a growth plan, as opposed to all the information at once.

@@ -3,11 +3,11 @@ I'll help you develop a strategy for playing as the Marmoset faction in Zoo Vadi
 As the Marmoset player going first, you have a unique advantage in being able to set the initial board state. Your special ability allows other players' animals to collect a different laurel token from the board when they move, which gives you significant negotiating power.
 Basic strategy points:
 
-Place your first animal strategically in an exhibit that will let you advance quickly
-Being first player, immediately work on establishing a presence in multiple exhibits
-Use your position as the negotiator who can help others grab valuable laurels
-Track which laurel tokens are most valuable and where they're located
-Build strong relationships with 1-2 other players early for mutual advancement
+**Place your first animal strategically in an exhibit that will let you advance quickly**
+**Being first player, immediately work on establishing a presence in multiple exhibits**
+**Use your position as the negotiator who can help others grab valuable laurels**
+**Track which laurel tokens are most valuable and where they're located**
+**Build strong relationships with 1-2 other players early for mutual advancement**
 
 Would you like to know more about the current board state? For example:
 
@@ -29,7 +29,7 @@ Zoo Keeper laurels (for players who will move the keeper to help you)
 High-value "III" laurels
 
 
-Control the narrative: Remind players that only you can help them get that specific high-value laurel they want, creating FOMO (fear of missing out).
+_Control the narrative:_ Remind players that only you can help them get that specific high-value laurel they want, creating FOMO (fear of missing out).
 
 3) Decision Heuristics for Marmoset
 When making decisions as the Marmoset, use these heuristics:
@@ -45,7 +45,7 @@ Scarcity leverage: When an exhibit is nearly full, your ability to let someone e
 4) Step-by-Step Reasoning Document
 Why Play Marmoset This Way
 
-Initial Positioning (Turns 1-3)
+**Initial Positioning (Turns 1-3)**
 
 Place your first animal in a bottom exhibit with a clear path upward
 Place your second animal in a different exhibit to diversify your options
@@ -53,9 +53,9 @@ Position your third animal to establish majority in a key 3-space exhibit
 Rationale: Creating early presence in multiple exhibits gives you flexibility
 
 
-Mid-Game Negotiation (Turns 4-7)
+**Mid-Game Negotiation (Turns 4-7)**
 
-Identify which players are advancing quickest and offer them your ability
+_Identify which players are advancing_ quickest and offer them your ability
 Hold one ability tile in reserve for late-game leverage
 Negotiate for both immediate laurels and future voting support
 Rationale: Your ability becomes more valuable as the game progresses and laurel values increase
@@ -63,7 +63,7 @@ Rationale: Your ability becomes more valuable as the game progresses and laurel 
 
 Laurel Accumulation (Throughout)
 
-Track high-value laurels and alert players when you can help them grab one
+_Track_ high-value laurels and alert players when you can help them grab one
 Ask for more than the minimum "I" laurel in return for your ability
 Trade up for higher-value laurels whenever possible
 Rationale: Your end score depends on laurel value, not quantity
@@ -97,7 +97,7 @@ The Zoo Keeper Circuit: Focus on helping players collect Zoo Keeper laurels, the
 
 6) Predicted Finish
 Based on the Marmoset's abilities and going first, I predict you will finish:
-Rank: 3
+**Rank: 3** - Note this was correct
 Confidence: 65%
 Reasoning:
 

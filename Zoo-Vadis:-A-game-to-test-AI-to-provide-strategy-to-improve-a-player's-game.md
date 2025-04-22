@@ -1,14 +1,15 @@
 # Question
 
-The goal of this activity is to test how useful ChatBot LLMs are at providing feedback on a game strategy.  Strategy (a.k.a. how to win or succeed) is a level beyond understanding the game or system, and in our teaching, relates to how to do something well.  Note that the LLM is being used here as a first aspect of strategy, when in reality, improvement is slow with repetition. 
+This activity aims to test how useful ChatBot LLMs are at providing feedback on a game strategy.  Strategy (a.k.a. how to win or succeed) is a level beyond understanding the game or system, and in our teaching, relates to how to do something well.  Note that the LLM is being used here as a first aspect of strategy, when in reality, improvement is slow with repetition. 
 
 # Method
 1. Choose a game - Zoo Vadis (https://boardgamegeek.com/boardgame/368061/zoo-vadis) - includes pdf of ruleset [Rules](https://boardgamegeek.com/filepage/258665/zoo-vadis-rules)
 2. Teach all the players at the table the game and give them a faction to play.
 3. With an LLM that has:
-* Rules as pdf - converted to txt below by an LLM
-* Transcript of Full teach, Questions, and Play
-ask it to with the following prompt below:
+* Rules as PDF - converted to TXT below by an LLM
+* Transcript of Full teach, Questions, and Play,
+ask it with the following prompt below
+4. Play Game, attempting to use LLM's strategic suggestions
 
 # Prompt
 

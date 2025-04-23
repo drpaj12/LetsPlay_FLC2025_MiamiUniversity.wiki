@@ -151,7 +151,7 @@ We repeated this 3 times in a five-player (3 new players and two who had played)
 
 What we observed is that the strategy was helpful in playing out the game with some obvious choices and somewhat faction-focused ideas based on player order.   Here are the responses generated for the first game:
 * 1st Player as the Marmosets using Claude (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Marmosets)
-* 2nd Player as the Rhinos using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Armadillos)
+* 2nd Player as the Rhinos using ChatGPT (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Rhinos)
 * 3rd Player (winner) as the Crocodiles (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Crocodiles)
 * 4th Player as the Tigers using Google Notebook (https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Tigers)
 * 5th Player as the Armadillos using ChatGPT, but missing the prompt above, so the LLM was making up rules and ideas

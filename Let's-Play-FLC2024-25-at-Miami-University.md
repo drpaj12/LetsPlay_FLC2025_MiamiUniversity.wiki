@@ -34,10 +34,6 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 
 The outstanding question in both of these is the complexity of the ideas/game, which is of a lighter nature.
 
-### A diary of experience with LLMs and games
-
-* This activity follows an experience with LLMs and games - [Diary of a gamer](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham). 
-
 ## Support
 
 We thank [Miami's Center of Teaching Excellence (CTE)](https://miamioh.edu/centers-institutes/center-for-teaching-excellence/index.html) for their support of this work!

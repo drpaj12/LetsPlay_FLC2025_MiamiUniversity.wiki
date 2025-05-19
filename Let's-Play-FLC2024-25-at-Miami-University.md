@@ -26,6 +26,10 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 
 * This activity looks at how well LLMs are at providing tutoring in a negotiation-style game - [Zoo Vadis: A game to test AI to give strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game).  The results suggest that in this space, more thought needs to be made on how to prompt the LLMs to provide smaller steps in improving strategy as more digestible learning steps.
 
+### Using LLMs to help tutor strategy (We argue strategy is related to more advanced level 2 skills that we teach)
+
+* This activity looks at how well LLMs are at providing tutoring in a negotiation-style game - [Zoo Vadis: A game to test AI to give strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game).  The results suggest that in this space, more thought needs to be made on how to prompt the LLMs to provide smaller steps in improving strategy as more digestible learning steps.
+
 ## Support
 
 We thank [Miami's Center of Teaching Excellence (CTE)](https://miamioh.edu/centers-institutes/center-for-teaching-excellence/index.html) for their support of this work!

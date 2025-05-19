@@ -26,9 +26,17 @@ With a focus on helping Miami Faculty who might be interested in directions to t
 
 * This activity looks at how well LLMs are at providing tutoring in a negotiation-style game - [Zoo Vadis: A game to test AI to give strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game).  The results suggest that in this space, more thought needs to be made on how to prompt the LLMs to provide smaller steps in improving strategy as more digestible learning steps.
 
-### Using LLMs to help tutor strategy (We argue strategy is related to more advanced level 2 skills that we teach)
+### Using LLMs to help teach a game that the instructor has less experience playing and/or understanding via experience
 
-* This activity looks at how well LLMs are at providing tutoring in a negotiation-style game - [Zoo Vadis: A game to test AI to give strategy to improve a player's game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Zoo-Vadis:-A-game-to-test-AI-to-provide-strategy-to-improve-a-player's-game).  The results suggest that in this space, more thought needs to be made on how to prompt the LLMs to provide smaller steps in improving strategy as more digestible learning steps.
+* This activity looks at a first principle taught without an expert in the room - [Durak: taught by the AI](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Andrew-Revelle).  The results suggest that this is possible, but the ideas need to be considered since the AI can mislead.
+
+* This activity looks at a first principle taught without an expert in the room - [Dumb ways to Die: taught by the AI by someone who has never played the game](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Roger-Justus).  The results suggest that this is possible and demonstrate how these tools allow for teaching without deep understanding.
+
+The outstanding question in both of these is the complexity of the ideas/game, which is of a lighter nature.
+
+### A diary of experience with LLMs and games
+
+* This activity follows an experience with LLMs and games - [Diary of a gamer](https://github.com/drpaj12/LetsPlay_FLC2025_MiamiUniversity/wiki/Dennis-Cheatham). 
 
 ## Support
 
